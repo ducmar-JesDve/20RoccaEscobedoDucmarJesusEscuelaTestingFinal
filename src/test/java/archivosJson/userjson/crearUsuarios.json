@@ -1,0 +1,22 @@
+[
+  {
+    "id": 250,
+    "username": "UsuarioArray1",
+    "firstName": "uno",
+    "lastName": "nueveocho",
+    "email": "unoocho@gmail.com",
+    "password": "123",
+    "phone": "923424233",
+    "userStatus": 0
+  },
+  {
+    "id": 251,
+    "username": "Usuario2",
+    "firstName": "uno",
+    "lastName": "nuevenueve",
+    "email": "unonueve@gmail.com",
+    "password": "12345",
+    "phone": "918333242",
+    "userStatus": 0
+  }
+]
